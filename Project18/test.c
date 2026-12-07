@@ -1,31 +1,38 @@
-//±àĞ´´úÂëÊµÏÖ£¬Ä£ÄâÓÃ»§µÇÂ¼Çé¾°£¬²¢ÇÒÖ»ÄÜµÇÂ½Èı´Î¡££¨Ö»ÔÊĞíÊäÈëÈı´ÎÃÜÂë£¬Èç¹ûÃÜÂëÕıÈ·ÔòÌáÊ¾µÇÂ½³É¹¦¡£ÈçÈı´Î
-// ¾ùÊäÈë´íÎó£¬ÔòÍË³ö³ÌĞò¡£
-//±È½ÏÁ½¸ö×Ö·û´®ÊÇ·ñÏàµÈ£¬²»ÄÜÊ¹ÓÃ==¡£¶øÓ¦¸ÃÊ¹ÓÃÒ»¸ö¿âº¯Êı£ºstrcmp
-//Èç¹û·µ»ØÖµÊÇ0£¬±íÊ¾2¸ö×Ö·û´®ÏàµÈ
+
 #include<stdio.h>
-#include<string.h>
+//int get_max(int x, int y)
+//{
+//	return (x > y ? x : y);
+//}
+//int main()
+//{
+//	int a = 0;
+//	int b = 0;
+//	scanf_s("%d %d", &a, &b);
+//
+//	int m = get_max(a, b);
+//
+//	printf("%d\n", m);
+//	return 0;
+//}
+
+//å†™ä¸€ä¸ªå‡½æ•°å¯ä»¥äº¤æ¢ä¸¤ä¸ªæ•´å‹å˜é‡çš„å†…å®¹
+void Swap(int* px,int* py)
+{
+	int z = *px;
+	*px = *py;
+	*py = z;
+}
+
 int main()
 {
-	int i = 0;
-	char password[20] = { 0 };
-	//¼ÙÉèÃÜÂëÊÇ×Ö·û´®£ºabcdef
-	for (i = 0;i < 3;i++)
-	{
-		printf("ÇëÊäÈëÃÜÂë£º>");
-		scanf_s("%s", password, 20);
-		if (strcmp(password, "abcdef") == 0)
-		{
-			printf("µÇÂ½³É¹¦\n");
-			break;
-		}
-		else
-		{
-			printf("ÃÜÂë´íÎó\n");
-		}
-	}
-	if (i == 3)
-	{
-		printf("Èı´ÎÃÜÂë¾ùÊäÈë´íÎó£¬ÍË³ö³ÌĞò\n");
-	}
+	int a = 0;
+	int b = 0;
+	scanf_s("%d %d", &a, &b);
+
+	printf("äº¤æ¢å‰:a=%d b=%d\n", a, b);
+	Swap(&a, &b);
+	printf("äº¤æ¢å:a=%d b=%d\n", a, b);
+
 	return 0;
 }
